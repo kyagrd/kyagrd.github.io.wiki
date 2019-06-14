@@ -4,6 +4,9 @@ Welcome to the kyagrd.github.io wiki!
 
 aaa
 
+![eqn1]
+
+
 ## testing wiki wiki
 
 aaa
@@ -21,3 +24,5 @@ some code
     testing wiki wiki
 
 code
+
+[eqn1]: http://chart.apis.google.com/chart?cht=tx&chl=m=\frac{m_0}{\sqrt{1-{\frac{v^2}{c^2}}}}
