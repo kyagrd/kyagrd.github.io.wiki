@@ -4,6 +4,8 @@ Welcome to the kyagrd.github.io wiki!
 
 aaa
 
+$\frac{m_0}{\sqrt{1-{\frac{v^2}{c^2}}}}$
+
 ![eqn1]
 
 
